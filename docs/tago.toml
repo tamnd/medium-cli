@@ -1,0 +1,10 @@
+title       = "medium"
+baseURL     = "https://medium-cli.tamnd.com/"
+description = "Browse Medium posts by user, tag or publication"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/medium-cli"
