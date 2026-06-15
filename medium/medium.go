@@ -21,6 +21,10 @@ import (
 // DefaultUserAgent identifies the client to Medium.
 const DefaultUserAgent = "medium/dev (+https://github.com/tamnd/medium-cli)"
 
+// Host is the site this client talks to, and the host the URI driver in
+// domain.go claims.
+const Host = "medium.com"
+
 // Config holds constructor parameters for the Client.
 type Config struct {
 	BaseURL   string        // default "https://medium.com"
